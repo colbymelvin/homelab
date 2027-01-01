@@ -3,7 +3,7 @@ Description=Grafana container for homelab monitoring
 
 [Container]
 ContainerName=grafana
-Image=docker.io/grafana/grafana:12.4.16
+Image=docker.io/grafana/grafana:12.4.18
 Network=homelab.network
 PublishPort=3000:3000
 Volume=grafana.volume:/var/lib/grafana
